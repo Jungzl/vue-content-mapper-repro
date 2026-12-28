@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "declaration": true
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.vue"
+  ],
+  "contentMappers": [
+    {
+      "package": "@vue/content-mapper",
+      "extensions": [
+        ".vue"
+      ],
+      "options": {
+        "dataAttributes": [
+          "data-*"
+        ]
+      }
+    }
+  ]
+}
